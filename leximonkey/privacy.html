@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LexiMonkey – ochrana soukromí</title>
+<meta name="claude:search" content="Zásady ochrany soukromí aplikace LexiMonkey v češtině i angličtině: jaká data aplikace používá, kam se ukládají, co se posílá do Googlu a překladače a jak data smazat. Limetková hlavička s ikonou opice a tabulka služeb.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="lime">
+ <div class="hero">
+  <div>
+   <a class="crumb" href="index.html">← LexiMonkey</a>
+   <h1>LexiMonkey nesbírá data o dětech</h1>
+   <p>Slovíčka, pokrok i hvězdičky zůstávají v telefonu a v iCloudu dítěte. Nejsou tu reklamy, sledování ani účet. Na internet jde jen to, co rodič výslovně zapne.</p>
+  </div>
+  <img class="logo" src="icon.svg" alt="Ikona LexiMonkey – opice" style="border-radius:22%">
+ </div>
+</header>
+<nav aria-label="LexiMonkey">
+ <a href="../index.html">Všechny aplikace</a>
+ <a href="index.html">O aplikaci a podpora</a>
+ <a href="privacy.html" aria-current="page">Ochrana soukromí</a>
+ <a href="privacy.html#english">Privacy (English)</a>
+</nav>
+<main>
+<h2 id="soukromi">Zásady ochrany soukromí</h2>
+<p class="mut">Platné od 19. 12. 2026. Týkají se aplikace LexiMonkey pro iPhone a iPad.</p>
+
+<h3>Kdo za aplikací stojí</h3>
+<p>Aplikaci vyvíjí soukromá osoba uvedená v App Storu jako vývojář. Kontakt: <a href="mailto:petr.urby@gmail.com">petr.urby@gmail.com</a>. Aplikace je zdarma, nemá reklamy ani nákupy v aplikaci.</p>
+
+<h3>Kde jsou data uložená</h3>
+<p>Kapitoly, slovíčka, pokrok, hvězdičky, jméno a profilový obrázek se ukládají v zařízení a v <b>soukromém iCloudu</b> uživatele (Apple), aby dítě mělo stejná data na iPhonu i iPadu. Vývojář k soukromému iCloudu přístup nemá. Platí pro ně <a href="https://www.apple.com/legal/privacy/">zásady ochrany soukromí společnosti Apple</a>.</p>
+
+<h3>Co aplikace posílá jinam</h3>
+<table class="stack">
+ <thead><tr><th>Funkce</th><th>Jaká data</th><th>Kam</th><th>Kdy</th></tr></thead>
+ <tbody>
+  <tr><td>Rodinný žebříček</td><td>Jméno (přezdívka), avatar ze seznamu, počet hvězdiček, kód a název skupiny</td><td>Veřejná databáze iCloudu aplikace (Apple)</td><td>Jen když se dítě připojí do skupiny. Vidí to jen ti, kdo znají kód skupiny. Profilová fotka se nikdy neposílá.</td></tr>
+  <tr><td>Čtení fotek pomocí AI</td><td>Fotka stránky z učebnice</td><td>Google Gemini (Google)</td><td>Jen když ji rodič zapne, odsouhlasí a zadá vlastní klíč Google. Výchozí stav je vypnuto.</td></tr>
+  <tr><td>Automatický překlad</td><td>Napsané cizí slovíčko</td><td>Překladová služba MyMemory (Translated srl)</td><td>Při psaní nového slovíčka. Jde vypnout v Nastavení → Překlady.</td></tr>
+  <tr><td>Věž pro dva</td><td>Jméno, avatar a průběh hry</td><td>Přímo do telefonu soupeře v místní síti</td><td>Jen během hry. Nic se neukládá na server.</td></tr>
+ </tbody>
+</table>
+<p>Fotky pro AI zpracovává Google podle svých <a href="https://ai.google.dev/gemini-api/terms">podmínek Gemini API</a> a <a href="https://policies.google.com/privacy">zásad ochrany soukromí</a>; data z bezplatného tarifu může použít ke zlepšování svých služeb. Proto nefoťte nic osobního. Slovíčka pro překlad zpracovává MyMemory podle <a href="https://mymemory.translated.net/doc/privacy.php">svých zásad</a>.</p>
+
+<h3>Co aplikace nedělá</h3>
+<ul>
+ <li>Nezobrazuje reklamy a nepoužívá analytické ani sledovací nástroje.</li>
+ <li>Nesbírá polohu, kontakty ani identifikátory pro reklamu.</li>
+ <li>Fotoaparát a fotky používá jen k přečtení slovíček; fotky si neukládá.</li>
+ <li>Výslovnost slovíček vzniká přímo v zařízení.</li>
+</ul>
+
+<h3>Děti</h3>
+<p>Aplikace je určená dětem a jejich rodičům. Vývojář o dětech žádná data nesbírá. Funkce, které posílají data mimo zařízení a iCloud (AI, žebříček), zapíná nebo schvaluje rodič.</p>
+
+<h3>Jak data smazat</h3>
+<ul>
+ <li><b>Žebříček:</b> 🏆 → ⋯ → Opustit skupinu. Záznam dítěte se smaže.</li>
+ <li><b>Vše ostatní:</b> smažte aplikaci a v Nastavení → [jméno] → iCloud → Spravovat úložiště → LexiMonkey smažte data.</li>
+ <li><b>Klíč pro AI:</b> vymažte ho v Nastavení aplikace nebo smažte aplikaci.</li>
+</ul>
+<p>Podle GDPR máte právo na informace, opravu a výmaz údajů. Napište na <a href="mailto:petr.urby@gmail.com">petr.urby@gmail.com</a>.</p>
+
+<h3>Změny</h3>
+<p>Při změně zásad se upraví tato stránka i datum platnosti.</p>
+
+<h2 id="english" lang="en">Privacy Policy (English)</h2>
+<div lang="en">
+<p class="mut">Effective 19 December 2026. Applies to the LexiMonkey app for iPhone and iPad.</p>
+<p>LexiMonkey is a free vocabulary app for children, made by an individual developer. It has no accounts, ads, in-app purchases, analytics or tracking. Contact: <a href="mailto:petr.urby@gmail.com">petr.urby@gmail.com</a>.</p>
+<p><b>Storage.</b> Chapters, words, progress, stars, name and profile picture are stored on the device and in the user's private iCloud (Apple). The developer has no access to this data.</p>
+<p><b>Data that leaves the device:</b></p>
+<ul>
+ <li><b>Family leaderboard</b> (only after joining a group): nickname, avatar from a built-in list, star count, group code and name are stored in the app's public iCloud database and shown only to people who know the group code. Profile photos are never sent. Leaving the group deletes the entry.</li>
+ <li><b>AI photo reading</b> (off by default; requires parental consent and the parent's own Google API key): photos of textbook pages are sent to Google Gemini under Google's terms and privacy policy.</li>
+ <li><b>Automatic translation</b> (can be turned off): typed foreign words are sent to the MyMemory translation service.</li>
+ <li><b>Tower game for two</b>: name, avatar and game progress are exchanged directly between two devices on the local network.</li>
+</ul>
+<p><b>Children.</b> The developer collects no personal data from children. Features that send data off the device are enabled or approved by a parent.</p>
+<p><b>Deletion.</b> Leave the group in the leaderboard, delete the app and remove its data in Settings → [name] → iCloud → Manage Storage, or write to the contact above.</p>
+</div>
+</main>
+<footer>Kontakt: <a href="mailto:petr.urby@gmail.com">petr.urby@gmail.com</a></footer>
+</body>
+</html>
